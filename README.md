@@ -1,10 +1,16 @@
-# Hi, I'm Senuri 👋
+<h1 align="center">Hi 👋, I'm Senuri Sathsarani</h1>
+<h3 align="center">A Data Science undergraduate and aspiring Machine Learning Engineer from Sri Lanka</h3>
 
-**Final-year Data Science undergraduate at NSBM Green University (University of Plymouth) · Aspiring Machine Learning Engineer**
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=senuri-sara&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-📍 Galle, Sri Lanka
-
-I enjoy building things with data, from classical machine learning to transformers, fine-tuning, RAG and AI agents. I'm working towards a career as an ML engineer and I'm currently looking for **ML / Data Science internship opportunities**.
+- 🎓 I'm a final-year **Data Science** student at **NSBM Green University** (University of Plymouth)
+- 🤖 I'm interested in **Machine Learning, Generative AI, NLP and Statistics**
+- 🌱 I'm currently learning **LLM fine-tuning, RAG and AI agents**
+- 💼 I'm looking for **ML / Data Science internship** opportunities
+- 📫 How to reach me: **senuri2006sathsarani@gmail.com**
+- 📍 Galle, Sri Lanka
 
 ---
 
@@ -57,5 +63,4 @@ I enjoy building things with data, from classical machine learning to transforme
 ---
 
 ### 📫 Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:senuri2006sathsarani@gmail.com)
