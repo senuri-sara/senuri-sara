@@ -1,0 +1,61 @@
+# Hi, I'm Senuri 👋
+
+**Final-year Data Science undergraduate at NSBM Green University (University of Plymouth) · Aspiring Machine Learning Engineer**
+
+📍 Galle, Sri Lanka
+
+I enjoy building things with data, from classical machine learning to transformers, fine-tuning, RAG and AI agents. I'm working towards a career as an ML engineer and I'm currently looking for **ML / Data Science internship opportunities**.
+
+---
+
+### 🚀 Featured projects
+
+| Project | What I built | Tech |
+|---|---|---|
+| [**LLM Practical Portfolio**](https://github.com/senuri-sara/10967109-LLM-Practical-Portfolio) | A GPT-style transformer built from scratch, LoRA fine-tuning of Qwen2.5-0.5B, a local RAG assistant, Graph RAG (multi-hop accuracy **0.25 → 0.92**) and AI agents with memory and Google Calendar tools | PyTorch, Hugging Face, PEFT, LangChain, Ollama, ChromaDB, Streamlit |
+| [**JAG – Garage Management System**](https://github.com/Kamaya7648/JAG) | Full-stack group project: frontend–backend integration, JWT authentication, calendar, reports, profile pages, deployment prep and CI pipeline | React, Node.js, Express, MongoDB, GitHub Actions |
+
+---
+
+### 🛠️ Skills
+
+**Core areas:** Machine Learning · Generative AI · Natural Language Processing (NLP) · Statistics · Python · R
+
+**Machine Learning & AI**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+
+**Data**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+**Web & Tools**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat&logo=leaflet&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+
+---
+
+### 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](YOUR-LINKEDIN-URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
