@@ -62,5 +62,15 @@
 
 ---
 
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senuri-sara/senuri-sara/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senuri-sara/senuri-sara/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/senuri-sara/senuri-sara/output/github-snake.svg" />
+</picture>
+
+---
+
 ### 📫 Connect with me
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:senuri2006sathsarani@gmail.com)
