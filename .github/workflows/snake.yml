@@ -2,7 +2,7 @@ name: Generate snake animation
 
 on:
   schedule:
-    - cron: "0 0 * * *" # runs every day at midnight (UTC)
+     - cron: "17 * * * *" # runs every hour
   workflow_dispatch: # lets you run it manually from the Actions tab
   push:
     branches:
